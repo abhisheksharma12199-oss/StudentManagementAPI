@@ -126,7 +126,7 @@ API endpoints can be tested using:
 
 ## Author
 
-Prince Maurya
+Abhishek Sharma
 
 ## License
 
